@@ -17,13 +17,64 @@
 
 ### 🧭 Where I've been
 
-<img src="https://github.com/modular.png?s=40" height="20" align="top" alt="Modular">&nbsp; **Modular** — Data platform infrastructure powering AI workloads at scale
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://github.com/modular">
+        <img src="https://github.com/modular.png?s=100" width="55" alt="Modular"><br>
+        <sub><b>Modular</b></sub>
+      </a>
+    </td>
+    <td>
+      <b>Senior Platform Engineer, Data Platform</b> &nbsp; <code>2024 – Present</code>
+      <br><br>
+      ◾ Building the data platform infrastructure that powers AI workloads at scale<br>
+      ◾ Core contributor to systems for data collection, processing, and quality
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/google.png?s=40" height="20" align="top" alt="Google">&nbsp; **Google** — Data platform for Gemini in Workspace · Search serving infrastructure
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://github.com/google">
+        <img src="https://github.com/google.png?s=100" width="55" alt="Google"><br>
+        <sub><b>Google</b></sub>
+      </a>
+    </td>
+    <td>
+      <b>Software Engineer</b> &nbsp; <code>2022 – 2024</code>
+      <br><br>
+      ◾ Built the data platform for <b>Gemini in Workspace</b> — the infrastructure behind how data is collected, processed, and used to improve Gemini across Workspace products<br>
+      ◾ Developed safe testing environments for <b>Search</b> serving infrastructure against production traffic<br>
+      ◾ Shipped infrastructure for the rollout of Search generative AI features<br>
+      ◾ On-call for a core Search binary, ensuring smooth global releases
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/SAP.png?s=40" height="20" align="top" alt="SAP">&nbsp; **SAP** — ABAP-to-TypeScript transpiler · OData frameworks · IoT pipeline monitoring
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://github.com/SAP">
+        <img src="https://github.com/SAP.png?s=100" width="55" alt="SAP"><br>
+        <sub><b>SAP</b></sub>
+      </a>
+    </td>
+    <td>
+      <b>Software Engineer</b> &nbsp; <code>2017 – 2022</code>
+      <br><br>
+      ◾ Built an <b>ABAP-to-TypeScript transpiler</b> that converted 60% of source code directly<br>
+      ◾ Implemented an OData Service Consumer enabling cross-product API integration<br>
+      ◾ Built ingestion pipeline monitoring for SAP IoT production landscapes<br>
+      ◾ Spearheaded 6 research projects in the innovation initiative
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/indiana-university.png?s=40" height="20" align="top" alt="Indiana University">&nbsp; **Indiana University** — M.S. Computer Science
+<br>
+
+<img src="https://github.com/indiana-university.png?s=40" height="20" align="top" alt="Indiana University">&nbsp; **Indiana University, Bloomington** — M.S. Computer Science
 
 ---
 
