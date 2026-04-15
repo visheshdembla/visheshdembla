@@ -17,13 +17,13 @@
 
 ### 🧭 Where I've been
 
-<img src="https://img.shields.io/badge/Modular-FF6B00?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjRkY2QjAwIi8+PHRleHQgeD0iNiIgeT0iMTgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPk08L3RleHQ+PC9zdmc+&logoColor=white" alt="Modular" height="22">&nbsp; Data platform infrastructure powering AI workloads at scale
+<img src="https://github.com/modular.png?s=40" height="20" align="top" alt="Modular">&nbsp; **Modular** — Data platform infrastructure powering AI workloads at scale
 
-<img src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google" height="22">&nbsp; Data platform for Gemini in Workspace · Search serving infrastructure
+<img src="https://github.com/google.png?s=40" height="20" align="top" alt="Google">&nbsp; **Google** — Data platform for Gemini in Workspace · Search serving infrastructure
 
-<img src="https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP" height="22">&nbsp; ABAP-to-TypeScript transpiler · OData frameworks · IoT pipeline monitoring
+<img src="https://github.com/SAP.png?s=40" height="20" align="top" alt="SAP">&nbsp; **SAP** — ABAP-to-TypeScript transpiler · OData frameworks · IoT pipeline monitoring
 
-<img src="https://img.shields.io/badge/Indiana_University-990000?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjOTkwMDAwIi8+PHRleHQgeD0iNSIgeT0iMTgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IndoaXRlIj5JVTwvdGV4dD48L3N2Zz4=&logoColor=white" alt="Indiana University" height="22">&nbsp; M.S. Computer Science
+<img src="https://github.com/indiana-university.png?s=40" height="20" align="top" alt="Indiana University">&nbsp; **Indiana University** — M.S. Computer Science
 
 ---
 
