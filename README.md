@@ -1,40 +1,48 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Vishesh Dembla — Senior Platform Engineer, Data Platform, Modular" src="assets/header-light.svg" width="100%">
-</picture>
+<img src="assets/accent.svg" width="100%" alt="">
 
-<p>
-  <a href="https://linkedin.com/in/visheshdembla"><img src="https://img.shields.io/badge/LinkedIn-visheshdembla-3D405B?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
-  <a href="https://x.com/_visheshdembla"><img src="https://img.shields.io/badge/X-__visheshdembla-3D405B?style=flat&logo=x&logoColor=white" alt="X"></a>
-</p>
+<div align="center">
 
----
+# Vishesh Dembla
 
-I'm a software engineer who likes working at the intersection of **infrastructure**, **compilers**, and **AI** — building the systems that make other systems possible.
+**Senior Platform Engineer, Data Platform @ [Modular](https://github.com/modular)** 🚀
 
-Currently a Senior Platform Engineer on the **Data Platform** team at [Modular](https://github.com/modular), where I work on the infrastructure that powers AI workloads at scale.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-visheshdembla-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/visheshdembla)&nbsp;
+[![X](https://img.shields.io/badge/X-__visheshdembla-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/_visheshdembla)
 
-Before this, I was at **Google** where I built the data platform for Gemini in Workspace — the infrastructure behind how data is collected, processed, and used to improve Gemini across Workspace products.
+*Building infrastructure at the intersection of data systems, compilers, and AI.*
 
-I also worked on Search serving infrastructure, including safe testing environments for production traffic and the rollout of Search's generative AI features.
-
-Before Google, I was at **SAP** where I built everything from an ABAP-to-TypeScript transpiler to OData service frameworks and IoT pipeline monitoring.
-
-I have a Master's in Computer Science from **Indiana University, Bloomington**.
+</div>
 
 ---
 
-### What I think about
+### 🧭 Where I've been
 
-**Infrastructure** — Making data systems reliable, fast, and pleasant to use  
-**Compilers** — Transpilers and language tooling; I keep ending up building these  
-**AI/ML** — The engineering behind LLMs and agents, not just using them  
-**Distributed Systems** — The kind that don't page you at 3am
+🟠 **Modular** — Data platform infrastructure powering AI workloads at scale  
+🔵 **Google** — Data platform for Gemini in Workspace · Search serving infrastructure  
+🟣 **SAP** — ABAP-to-TypeScript transpiler · OData frameworks · IoT pipeline monitoring  
+🎓 **Indiana University, Bloomington** — M.S. Computer Science
 
 ---
 
-### Tech I reach for
+### 💭 What I think about
 
-**Languages** — `Python` · `C++` · `Java` · `TypeScript` · `SQL`  
-**Infrastructure** — `Kubernetes` · `Kafka` · `PostgreSQL` · `MongoDB` · `Redis`
+🏗️ **Infrastructure** — Making data systems reliable, fast, and pleasant to use  
+🔧 **Compilers** — Transpilers and language tooling; I keep ending up building these  
+🤖 **AI/ML** — The engineering behind LLMs and agents, not just using them  
+🌐 **Distributed Systems** — The kind that don't page you at 3am
+
+---
+
+### 🛠️ Tech I reach for
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
